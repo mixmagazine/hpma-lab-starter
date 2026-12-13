@@ -1,8 +1,7 @@
 # hpma-lab
 
 A personal, public-data-only lab for learning to operate highly persistent
-multi-agent (HPMA) swarms — and the evidence base for a Tier 1 Anthropic
-Applied AI Architect application.
+multi-agent (HPMA) swarms
 
 Plan: 4 weeks, Mon Dec 7, 2026 – Sun Jan 3, 2027, ~10 hrs/week.
 Full plan: see `hpma-4-week-plan.md` (kept outside this repo).
