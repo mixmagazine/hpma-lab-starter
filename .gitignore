@@ -1,0 +1,17 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local data / outputs (keep runs out of the repo unless deliberately saved)
+*.jsonl
+*.log
+data/
+outputs/

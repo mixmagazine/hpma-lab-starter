@@ -1,0 +1,3 @@
+python-dotenv>=1.0
+# Week 1 only — add langgraph / langmem in Week 2, claude-agent-sdk in Week 3.
+# Keep this file minimal until a week actually needs a dependency.
