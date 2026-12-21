@@ -1,0 +1,29 @@
+{
+  "memories": [
+    {
+      "date": "2026-12-11",
+      "finding": "Baseline closes Fri Dec 11: ANT $121.64, NBIS $84.29 (-6.58%), META $687.34 (+5.85%), CoreWeave $40.75. ANT joins Russell indexes effective Mon Dec 14 open and the Nasdaq-100 effective before the open Mon Dec 21; NBIS keeps its Nasdaq-100 seat, CoreWeave is removed. No official ANT index weight was published; estimates conflicted (~0.8-2.0%, passive buying ~$6-16B) and stay estimates until a pro-forma appears.",
+      "source": "HPMA Week 2 ANT baseline (day-1 evidence file), Fri Dec 11 closes"
+    },
+    {
+      "date": "2026-12-15",
+      "finding": "First lock-up release absorbed: up to 303M shares became eligible Tue Dec 15 and ANT closed $129.22 (+4.88%, intraday record high $131.84, low $123.31, never near Monday's $117.25 low), with no reported holder dump. NBIS $85.57, META $657.72, rotation 1 META = 7.69 NBIS. Caveat: an Oracle-driven tech tailwind the same day means this was not a clean unlock-only test. Next releases: Jan 5, Jan 19, Feb 2, 2027.",
+      "source": "ANT unlock-day close read, Tue Dec 15 (Finnhub closes; Motley Fool Dec 15)"
+    },
+    {
+      "date": "2026-12-14",
+      "finding": "Confounders not to misattribute: Oracle reported Mon Dec 14 after close (revenue $22.1B +38%, OCI +146%, RPO $638B down sequentially, capex guide held $90-95B). Micron reports Thu Dec 17 after close vs guide revenue ~$61.5B +/-$1.5B, non-GAAP EPS $38.15 +/-$1.00; next-quarter guide and HBM/memory-pricing commentary are the signal. Fri Dec 18 combines reconstitution trading at the close, quarterly options expiration, and the Micron reaction - volume that day is not fundamental signal.",
+      "source": "HPMA Week 2 ANT baseline, confounders section (Oracle Dec 14 print; Micron guide)"
+    },
+    {
+      "date": "2026-12-20",
+      "source": "swarm run smoke1 (approved memo: outputs/smoke1-memo.md)",
+      "finding": "Day-3 brief approved; see memo for claims and markers."
+    },
+    {
+      "date": "2026-12-20",
+      "source": "swarm run day3 (approved memo: outputs/day3-memo.md)",
+      "finding": "Day-3 brief approved; see memo for claims and markers."
+    }
+  ]
+}

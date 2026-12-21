@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+.DS_Store
 
 # Python
 __pycache__/
@@ -15,3 +16,6 @@ venv/
 *.log
 data/
 outputs/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
